@@ -1,3 +1,5 @@
 # scrabble_dico
 
-A new Flutter project.
+scrabble dico
+
+https://www.listesdemots.net/touslesmots.txt

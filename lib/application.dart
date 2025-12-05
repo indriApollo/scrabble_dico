@@ -38,7 +38,7 @@ class Letter {
 }
 
 class Db {
-  static const dbMD5 = 'c7e5969c8046582d401468b04f8868b3';
+  static const dbMD5 = '0d28538e98d8279c0a9f20ed5702e248';
   static const dbName = 'db.sqlite';
   static late Database _conn;
 
